@@ -40,6 +40,7 @@
 .access-container button:hover{
     cursor: pointer;
     background-color: #27a655;
+    border:none;
 }
 #hero-section{
     border: 1px solid #000000;
@@ -98,6 +99,7 @@
     font: 16px;
     font-weight: 600;
     cursor: pointer;
+    border-radius: 4px;
 }
 .hero-btn .btn-2 img{
     height:20px;
