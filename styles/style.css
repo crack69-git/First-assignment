@@ -35,3 +35,59 @@
     color: #FFFFFF;
     border: none;
 }
+#hero-section{
+    border: 1px solid #000000;
+    width: 1600px;
+    height: 674px;
+    background-image: url('../assets/hero-bg.png');
+    text-align: center;
+    background-repeat: no-repeat;
+}
+.hero-container{
+    /* border: 1px solid #000000; */
+    color:#FFFFFF;
+    margin:115px 415px auto 415px;
+}
+.hero-container .bar p{
+    font-size: 16px;
+    border: 1px solid #FFFFFF;
+    background-color: white;
+    color: #30B868;
+    /* border: 1px solid #30B868; */
+    border-radius: 1000px;
+    margin: 0 270px;
+    padding: 8px 12px;
+}
+.hero-container .hero-text h1{
+    /* border: 1px solid #000000; */
+    font-size: 72px;
+    padding: 16px 0;
+}
+.hero-container .hero-text span{
+    color: #30B868;
+}
+.hero-text p{
+    font-size: 18px;
+    line-height: 24px;
+    margin-bottom: 32px;
+    font-weight: 400;
+}
+.hero-container .hero-btn .btn-1{
+    font-size: 16px;
+    font-weight: 600;
+    padding: 12px 16px;
+    color: white;
+    background-color: #30B868;
+    border:none;
+    border-radius: 4px;
+    margin-right: 16px;
+}
+.hero-container .hero-btn .btn-2{
+    background: none;
+    border: 1px solid white;
+    color: white;
+    padding: 12px 16px;
+    font: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
