@@ -200,3 +200,27 @@
     background-color: #30B868;
     margin: 24px 0;
 }
+#footer-section{
+    border: 1px solid #000000;
+    background-color: #051531;
+    width: 1600px;
+    height: 400px;
+    padding: 120px 120px 30px 120px;
+    color:white;
+}
+.footer-container{
+    display: flex;
+    gap: 1001px;
+    margin-bottom: 80px;
+}
+#footer-section .footer-right p{
+    font-size: 20px;
+    line-height: 28px;
+}
+#footer-section p{
+    text-align: center;
+    font-size: 16px;
+    line-height: 24px;
+    padding-top: 30px;
+    font-weight: 400;
+}
